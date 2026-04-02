@@ -1,3 +1,5 @@
+using Fullstack_Devs.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.

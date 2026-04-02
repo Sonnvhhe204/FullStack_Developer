@@ -1,0 +1,6 @@
+@Fullstack_Devs_HostAddress = http://localhost:5197
+
+GET {{Fullstack_Devs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
